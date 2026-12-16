@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mgmods786.github.io/lajvora-website/sitemap.xml
